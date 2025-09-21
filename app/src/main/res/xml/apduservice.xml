@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:apduServiceBanner="@mipmap/ic_launcher"
+    android:description="@string/app_name"
+    android:requireDeviceUnlock="false">
+    <aid-group android:category="other" android:description="@string/app_name">
+        <aid-filter android:name="F01234567890"/>
+    </aid-group>
+</host-apdu-service>
