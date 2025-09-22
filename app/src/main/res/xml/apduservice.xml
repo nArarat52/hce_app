@@ -3,7 +3,7 @@
     android:apduServiceBanner="@mipmap/ic_launcher"
     android:description="@string/app_name"
     android:requireDeviceUnlock="false">
-    <aid-group android:category="other" android:description="@string/app_name">
-        <aid-filter android:name="F01234567890"/>
+    <aid-group android:category="payment" android:description="@string/app_name">
+        <aid-filter android:name="F0123456789012"/>
     </aid-group>
 </host-apdu-service>
